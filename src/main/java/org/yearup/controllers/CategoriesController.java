@@ -34,8 +34,7 @@ public class CategoriesController {
     // add the appropriate annotation for a get action
     @GetMapping()
     public ResponseEntity<List<Category>> getAll()
-    {
-        // find and return all categories
+    {// find and return all categories
         List<Category> categories = categoryService.getAllCategories();
         return ResponseEntity.ok(categories);
     }
