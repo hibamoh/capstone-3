@@ -29,26 +29,26 @@ public class CategoriesController {
     public CategoriesController(CategoryService categoryService, ProductService productService){
         this.categoryService = categoryService;
         this.productService = productService;
-
     }
 
     // add the appropriate annotation for a get action
-    public List<Category> getAll()
+    @GetMapping()
+    public ResponseEntity<List<Category>> getAll()
     {
         // find and return all categories
-        return null;
+        List<Category> categories = categoryService.getAllCategories();
+        return ResponseEntity.ok(categories);
     }
 
     // add the appropriate annotation for a get action
-    public Category getById(@PathVariable int id)
-    {
-        // get the category by id
-        return null;
+    @GetMapping("/{id}")
+    public ResponseEntity<Category> getById(@PathVariable int id)
+    {// get the category by id
+        Category category = categoryService.getById(id);
+        return ResponseEntity.ok(category);
     }
-
     // the url to return all products in category 1 would look like this
     // https://localhost:8080/categories/1/products
-
 
     @GetMapping("{categoryId}/products")
     public List<Product> getProductsById(@PathVariable int categoryId)
