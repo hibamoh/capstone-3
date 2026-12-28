@@ -87,6 +87,8 @@ public class CategoriesController {
     public ResponseEntity<Void> deleteCategory(@PathVariable int id)
     {
         // delete the category by id and return status 204 No Content
-        return null;
+        Category deleteCategory = categoryService.delete(id);
+
+        return ResponseEntity.noContent().build();
     }
 }
