@@ -33,13 +33,14 @@ public class CategoryService {
 
     public Category update(int categoryId, Category category) {
         // update category and return the updated category
-        Category newCategory = categoryRepository.findById(categoryId).orElse(null);
-        if (newCategory == null){
+        Category updatedCategory = categoryRepository.findById(categoryId).orElse(null);
+        if (updatedCategory == null){
             throw new EntityNotFoundException();
         }
-        newCategory.setCategoryId(categoryId);
+        updatedCategory.setName(category.getName());
+        updatedCategory.setDescription(category.getDescription());
 
-        return categoryRepository.save(newCategory);
+        return categoryRepository.save(updatedCategory);
     }
 
 

@@ -46,6 +46,9 @@ public class CategoriesController {
     public ResponseEntity<Category> getById(@PathVariable int id)
     {// get the category by id
         Category category = categoryService.getById(id);
+        if(category == null){
+            return ResponseEntity.notFound().build();
+        }
         return ResponseEntity.ok(category);
     }
     // the url to return all products in category 1 would look like this
@@ -77,6 +80,9 @@ public class CategoriesController {
     {
         // update the category by id and return the updated category (200 OK)
         Category updatedCategory = categoryService.update(id, category);
+        if(updatedCategory == null){
+            return ResponseEntity.notFound().build();
+        }
          return ResponseEntity.ok(updatedCategory);
     }
 
@@ -87,7 +93,10 @@ public class CategoriesController {
     public ResponseEntity<Void> deleteCategory(@PathVariable int id)
     {
         // delete the category by id and return status 204 No Content
-       categoryService.delete(id);
+      Category deleteCategory = categoryService.delete(id);
+        if(deleteCategory == null){
+            return ResponseEntity.notFound().build();
+        }
 
         return ResponseEntity.noContent().build();
     }
