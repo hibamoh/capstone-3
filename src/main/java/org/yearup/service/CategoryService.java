@@ -43,10 +43,14 @@ public class CategoryService {
     }
 
 
-
-    public Category delete(int categoryId)
-    {
+    public Category delete(int categoryId) {
         // delete category
-        return null;
+        Category category = categoryRepository.findById(categoryId).orElse(null);
+        if (category == null) {
+            return null;
+        }
+        categoryRepository.delete(category);
+
+        return category;
     }
 }
