@@ -2,7 +2,7 @@
 # hiba's store ⪩ ⪨ ꠹
 
 
-### computah! what is the quickest way to complete capstone 3 .. no ai 
+### computah! what is the quickest way to complete capstone 3 ... no ai ... PUTER DO YOU HERE ME?
 
 <img width="498" height="320" alt="image" src="https://github.com/user-attachments/assets/81d6932a-8ba7-438e-814b-dddeb8a8dde8" />
 
@@ -69,3 +69,5 @@ To run the backend API locally:
 
 6. Use Insomnia to test the API endpoints or launch the frontend application to interact with the online store.
 
+## What I Would do Differently?
+..... do more. If time and my energy allowed it, I would reach for the stars and work on the optional parts. Due to proper burnout, I was unable to give it my best, so I settled for the bare minimum. I know... shame on me. But alas! We made it to the very end... so glad that you stuck around. 
