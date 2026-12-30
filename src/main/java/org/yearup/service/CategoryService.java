@@ -31,6 +31,7 @@ public class CategoryService {
         return categoryRepository.save(category);
     }
 
+
     public Category update(int categoryId, Category category) {
         // update category and return the updated category
         Category updatedCategory = categoryRepository.findById(categoryId).orElse(null);
