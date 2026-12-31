@@ -2,7 +2,7 @@
 # hiba's store ⪩ ⪨ ꠹
 
 
-### computah! what is the quickest way to complete capstone 3 ... no ai ... PUTER DO YOU HERE ME?
+### computah! what is the quickest way to complete capstone 3 ... no ai ... PUTER DO YOU HEAR ME?
 
 <img width="498" height="320" alt="image" src="https://github.com/user-attachments/assets/81d6932a-8ba7-438e-814b-dddeb8a8dde8" />
 
